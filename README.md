@@ -1,17 +1,44 @@
-# car_installment_app
+# Car Installments (คำนวณงวดรถ)
 
-A new Flutter project.
+ต้องใช้ Flutter 3.47 ขึ้นไป (ใช้แพ็กเกจ material_ui)
 
-## Getting Started
+## วิธีรัน
+```
+cd car _installment_app
+flutter pub get
+flutter run
+```
 
-This project is a starting point for a Flutter application.
+## โครงสร้าง
+- `lib/views/splash_screen_ui.dart` แสดง 3 วินาที แล้วไป CarInputUi (ย้อนกลับไม่ได้)
+- `lib/views/car_input_ui.dart` ฟอร์มกรอกข้อมูล
+- `lib/services/car_installment_calculator.dart` สูตรคำนวณ
 
-A few resources to get you started if this is your first Flutter project:
+## สูตรคำนวณ
+เงินดาวน์ = ราคารถ * เงินดาวน์ (%) / 100
+ยอดจัด = ราคารถ - เงินดาวน์
+ดอกเบี้ยทั้งหมด = ยอดจัด * (ดอกเบี้ย (ร้อยละต่อปี) / 100 ) * (ระยะเวลาผ่อน (เดือน) / 12)
+ค่างวดรถ = ( ยอดจัด + ดอกเบี้ยทั้งหมด) / ระยะเวลาผ่อน (เดือน)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Screenshots
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<kbd>
+   <img width="300" alt="localhost_60373_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/eb4f845d-c73a-4a09-8b78-f032f8846cb1" />
+
+</kbd>
+&nbsp; &nbsp; &nbsp; &nbsp;
+<kbd>
+   <img width="300" alt="localhost_60373_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/f6e2bec9-a145-410f-8bb0-186719dfe0ca" />
+</kbd>
+<br><br>
+
+<kbd>
+   <img width="300" alt="localhost_60373_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/b784a0b6-4d33-430c-a443-55d71abf0afe" />
+
+</kbd>
+&nbsp; &nbsp; &nbsp; &nbsp;
+<kbd>
+  <img width="300" alt="localhost_60373_(iPhone 16 Pro Max) (3)" src="https://github.com/user-attachments/assets/068f6eac-598e-4a29-a772-42fde66b4a29" />
+
+</kbd>
+
