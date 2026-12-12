@@ -7,7 +7,7 @@ import '../app_colors.dart';
 import 'car_input_ui.dart';
 
 // ===== แก้ไขข้อความท้ายหน้า Splash ตรงนี้ =====
-const String kCreatedBy = 'Created by Armmy MeowKingKai';
+const String kCreatedBy = 'Created by 6952D10011 Pongpiset';
 const String kUniversity = 'Southeast Asia University';
 // ============================================
 
