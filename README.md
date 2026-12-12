@@ -23,22 +23,18 @@ flutter run
 ## Screenshots
 
 <kbd>
-   <img width="300" alt="localhost_60373_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/eb4f845d-c73a-4a09-8b78-f032f8846cb1" />
+   <img width="300" alt="Screenshot 2026-12-12 234917" src="https://github.com/user-attachments/assets/eafdf517-85ef-450b-8466-3b56a553d677" />
 
 </kbd>
-&nbsp; &nbsp; &nbsp; &nbsp;
 <kbd>
-   <img width="300" alt="localhost_60373_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/f6e2bec9-a145-410f-8bb0-186719dfe0ca" />
+   <img width="300"  alt="Screenshot 2026-12-12 234942" src="https://github.com/user-attachments/assets/7bcecf98-0be0-4f24-a8cf-c563aa1b4771" />
 </kbd>
 <br><br>
-
 <kbd>
-   <img width="300" alt="localhost_60373_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/b784a0b6-4d33-430c-a443-55d71abf0afe" />
-
+   <img width="300" alt="Screenshot 2026-12-12 235002" src="https://github.com/user-attachments/assets/3caa0832-0756-4696-9562-aa8f74443cbe" />
 </kbd>
-&nbsp; &nbsp; &nbsp; &nbsp;
 <kbd>
-  <img width="300" alt="localhost_60373_(iPhone 16 Pro Max) (3)" src="https://github.com/user-attachments/assets/068f6eac-598e-4a29-a772-42fde66b4a29" />
+  <img width="300" alt="Screenshot 2026-12-12 235040" src="https://github.com/user-attachments/assets/2dcd5d48-702c-493b-b925-472fcf7723b3" />
 
 </kbd>
 
